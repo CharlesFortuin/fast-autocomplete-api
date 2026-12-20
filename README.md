@@ -50,7 +50,7 @@ fast-autocomplete-api/
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
-   git clone [https://github.com/CharlesFortuin/fast-autocomplete-api.git](https://github.com/CharlesFortuin/fast-autocomplete-api.git)
+   git clone https://github.com/CharlesFortuin/fast-autocomplete-api.git
    cd fast-autocomplete-api
    python3 -m venv .venv
    source .venv/bin/activate
